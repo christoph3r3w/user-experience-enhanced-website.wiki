@@ -15,6 +15,14 @@ a visualization of the ui-states and the UML diagram for the posting of the shar
 
 ## CSS
 
+## Principles and conventions
+
+### CLS
+
+### PE
+
+### Core web vitals
+
 
 # Test
 

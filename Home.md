@@ -11,6 +11,5 @@ Welcome to the user-experience-enhanced wiki
 * During testing, you employed various methods to ensure your website meets standards and is user-friendly.
 * You enhanced the interface using client-side JavaScript to make it more interactive.
 
-# Reflection
+# Reflection & Feedback Midterm
 
-# Sprint 9 review 

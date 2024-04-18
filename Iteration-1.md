@@ -49,6 +49,9 @@ I did the following to test the performance of the site
 
 > AND MORE...
 
-## Break the web deeltaak
+> * Multiple device test
+> * accesibility
+> * User test with classmate issues
 
-> https://github.com/christoph3r3w/break-the-web/wiki/website-audits
+
+

@@ -8,12 +8,15 @@ a visualization of the ui-states and the UML diagram for the posting of the shar
 
 # Build
 ## Node & Express 
+> Show with partial commits your progression
 
 ## HTML
+> Show with partial commits your progression
 
 ### Layout-shift
 
 ## CSS
+> Show with partial commits your progression
 
 ## Principles and conventions
 

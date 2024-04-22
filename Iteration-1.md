@@ -7,9 +7,22 @@ a visualization of the ui-states and the UML diagram for the posting of the shar
 
 
 # Build
+I started by refactoring my code 
+this entailed reducing redundant node code, streamlining my HTML by adding components with partials, adding width and height to my Img elements to reduce layout-shifting, and removing clutter CSS code.
+
+
+ 
+
+
 ## Node & Express 
 
-i started by refactoring my code to reduced redundent code or just to reduce clutter
+
+
+
+
+i reduced layout-shifting by using  
+I made my like buttons into partials. which will allow them to work as components and this helped with client-side rendering.
+
 > Show with partial commits your progression
 
 ## HTML

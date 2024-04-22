@@ -14,3 +14,9 @@ Welcome to the user-experience-enhanced wiki
 # Reflection & Feedback Midterm
 
 ### feedback client
+The client was pleased with the product but was expecting more of a redesign for the site. they reiterated that they would like to see us work more on redesigning a component or landmark of the site, and later we can combine all of our unique creations. 
+
+so the goal now is to focus on the performance of the site, the states, and the redesigning of a specific piece of the site.
+
+### feedback Midterm
+I received minimal relevant feedback for my midterm. I can highlight that they would like me to work on 

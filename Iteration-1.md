@@ -8,6 +8,8 @@ a visualization of the ui-states and the UML diagram for the posting of the shar
 
 # Build
 ## Node & Express 
+
+i started by refactoring my code to reduced redundent code or just to reduce clutter
 > Show with partial commits your progression
 
 ## HTML

@@ -1,5 +1,7 @@
 Welcome to the user-experience-enhanced wiki 
 
+To [Analyze 👉🏿](https://github.com/christoph3r3w/user-experience-enhanced-website/wiki/Analyze)
+
 # D.O.D
 
 * You designed and created a website using Node, Express, and EJS, along with a REST API.

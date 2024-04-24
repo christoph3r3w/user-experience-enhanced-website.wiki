@@ -17,23 +17,37 @@ this entailed reducing redundant node code, streamlining my HTML by adding compo
 ## Node & Express 
 
 
-
-
-
-i reduced layout-shifting by using  
-I made my like buttons into partials. which will allow them to work as components and this helped with client-side rendering.
+  
 
 > Show with partial commits your progression
 
 ## HTML
+I made my like and share buttons into partials, allowing them to work as components that can be rendered on the client side.
+> [like/share commit](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/bf8feefac6e35df5815d1f2e8e916d0dd17a8cee)
 
-https://github.com/christoph3r3w/user-experience-enhanced-website/commit/bf8feefac6e35df5815d1f2e8e916d0dd17a8cee
-> Show with partial commits your progression
 
 ### Layout-shift
+Layout shifting refers to the phenomenon where elements on a webpage move unexpectedly during the loading process. This occurs when content loads dynamically or changes size after the initial render
+
+to prevent this we give the asset a defined width and height. 
+> I did the following here : [commit ](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/ef2934f57fbc3a03c939e2339cd622e2c4f50731)
+
+### responsive image
+To ensure responsive images on your site, you should provide multiple formats and file sizes for your `<img>` or/and `<picture>` tags.
+I have done this like this: 
+
 
 ## CSS
-> Show with partial commits your progression
+The client wanted us to integrate our concepts into the general design. so tried adding the following
+* a change to the latest articles 
+<img width="418" alt="layout update" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/d0ae1bd1-0bf4-4299-9dc8-ada165f3622c">
+
+> [ experimental feature](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/4d17602faa7f40bef3fdb0575b5f536889d900cf) and [styling for experimental feature ](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/b4b15616a31e33783a37c4f6650c1dabfa35998a)
+
+
+
+
+
 
 ## Principles and conventions
 

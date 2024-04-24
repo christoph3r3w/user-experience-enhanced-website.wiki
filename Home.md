@@ -19,4 +19,5 @@ The client was pleased with the product but was expecting more of a redesign for
 so the goal now is to focus on the performance of the site, the states, and the redesigning of a specific piece of the site.
 
 ### feedback Midterm
+> fix this 
 I received minimal relevant feedback for my midterm. I received the following feedback and acknowledge the setbacks mentioned. I'm already addressing them by prioritizing the maintenance of Portflow checkpoint tasks and improving documentation. Additionally, I understand the importance of structured work in HTML and will focus on enhancing this aspect. Moreover, I'll incorporate feedback into my sketching process. Moving forward, I aim to demonstrate visible improvements in the upcoming sprints.

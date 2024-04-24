@@ -1,18 +1,24 @@
 # Design
 
+During this sprint, I focused on the design for the UI states and some general design aspects
+
+<br>
+
 ## UI-states & UML diagram
-a visualization of the ui-states and the UML diagram for the posting of the share and like data
+A visualization of the ui-states and the UML diagram for the posting of the share and like data
 
 <img width="800" alt="UI-states & UML diagram" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/9079f05c-adb5-4ff9-8704-76661148d749">
+
+<br>
+<br>
+<br>
 
 
 # Build
 I started by refactoring my code 
 this entailed reducing redundant node code, streamlining my HTML by adding components with partials, adding width and height to my `<Img>` elements to reduce layout-shifting, and removing clutter CSS code.
 
-
- 
-
+<br>
 
 ## Node & Express 
 
@@ -36,9 +42,11 @@ if (request.body.enhanced) {
 
 > client-side : [client side fetching](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/e5e54a4f2c9820e5a1e85e9b5e8453291f0c7e9a) and [ cleint-side fetching 2](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/ec395d35a310d44510e1d8bba2e477475578559e)
 
-  
+<br>
 
 ## HTML
+
+### like and share
 I made my like and share buttons into partials, allowing them to work as components that can be rendered/updated on the client side.
 ```HTML
 <form method="post" action="/post/<%= post.id %>/likes">
@@ -66,9 +74,10 @@ to prevent this we give the asset a defined width and height.
 To ensure responsive images on your site, you should provide multiple formats and file sizes for your `<img>` or/and `<picture>` tags.
 I have done this like this: 
 
+<br>
 
 ## CSS
-The client wanted us to integrate our concepts into the general design. so tried adding the following
+The client wanted us to integrate our concepts into the general design. so i tried adding the following
 * A change to the latest articles 
 <img width="600" alt="layout update" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/d0ae1bd1-0bf4-4299-9dc8-ada165f3622c">
 
@@ -80,8 +89,9 @@ The client wanted us to integrate our concepts into the general design. so tried
 
 > commit here
 
-
-
+<br>
+<br>
+<br>
 
 ## Principles and conventions
 
@@ -91,6 +101,9 @@ The client wanted us to integrate our concepts into the general design. so tried
 
 ### Core web vitals
 
+<br>
+<br>
+<br>
 
 # Test
 
@@ -102,8 +115,7 @@ most of the issues had to do with nesting principles. for example, you can not n
 
 <img width="800" alt="validation post HTML" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/9cdc819c-e2a0-4d49-8008-63b8d7882769">
 
-
-
+<br>
 
 ## Performace
 

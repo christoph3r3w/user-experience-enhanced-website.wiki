@@ -1,0 +1,101 @@
+# Design
+
+During this sprint, I focused on the design for the UI states and some general design aspects
+
+<br>
+
+## wireflow
+
+## 
+
+
+<br>
+<br>
+<br>
+
+
+# Build
+I started by refactoring my code 
+this entailed reducing redundant node code, streamlining my HTML by adding components with partials, adding width and height to my `<Img>` elements to reduce layout-shifting, and removing clutter CSS code.
+
+<br>
+
+## Node & Express 
+
+
+> server-side :  [general server side changes](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/b6b2e67b4a4b6d203246a2aebcb66b1ff0606891)
+
+> client-side : [client side fetching](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/e5e54a4f2c9820e5a1e85e9b5e8453291f0c7e9a) and [ cleint-side fetching 2](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/ec395d35a310d44510e1d8bba2e477475578559e)
+
+<br>
+
+## HTML
+
+### like and share
+> I made my like and share buttons into partials, allowing them to work as components that can be rendered/updated on the client side.
+
+> [like/share commit](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/bf8feefac6e35df5815d1f2e8e916d0dd17a8cee)
+
+
+### responsive image
+To ensure responsive images on your site, you should provide multiple formats and file sizes for your `<img>` or/and `<picture>` tags.
+I have done this like this: 
+
+<br>
+
+## CSS
+> The client wanted us to integrate our concepts into the general design. so i tried adding the following
+> * A change to the latest articles 
+> <img width="600" alt="layout update" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/d0ae1bd1-0bf4-4299-9dc8-ada165f3622c">
+
+> > [ experimental feature](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/4d17602faa7f40bef3fdb0575b5f536889d900cf) and [styling for experimental feature ](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/b4b15616a31e33783a37c4f6650c1dabfa35998a)
+
+> * A new header idea 
+
+> <img width="600" alt="header update" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/11767839-72ab-4806-9b73-ac274cbac7e3">
+
+> > commit here
+
+<br>
+<br>
+<br>
+
+## Principles and conventions
+
+### CLS
+
+### PE
+
+### Core web vitals
+
+<br>
+<br>
+<br>
+
+# Test
+
+## HTML validation
+I validated my HTML and these were the results:
+
+> most of the issues had to do with nesting principles. for example, you can not nest a `<p>` element in a `<span>` or `<h3>`.
+ which can be fixed in my next iteration. 
+
+
+
+<br>
+
+## Performace
+
+I did the following to test the performance of the site
+
+* **Second lighthouse test**
+
+
+> AND MORE...
+
+> * Multiple device test
+> * accesibility
+> * User test with classmate issues
+
+
+

@@ -87,7 +87,7 @@ The client wanted us to integrate our concepts into the general design. so i tri
 
 <img width="600" alt="header update" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/11767839-72ab-4806-9b73-ac274cbac7e3">
 
-> commit here
+> [Dynamic header commits](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/84a070795c15584f107ad9b005ba984955690c93)
 
 <br>
 <br>

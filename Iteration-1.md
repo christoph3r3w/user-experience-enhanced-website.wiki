@@ -83,6 +83,8 @@ The client wanted us to integrate our concepts into the general design. so i tri
 
 > [ experimental feature](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/4d17602faa7f40bef3fdb0575b5f536889d900cf) and [styling for experimental feature ](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/b4b15616a31e33783a37c4f6650c1dabfa35998a)
 
+<br>
+
 * A new header idea 
 
 <img width="600" alt="header update" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/11767839-72ab-4806-9b73-ac274cbac7e3">

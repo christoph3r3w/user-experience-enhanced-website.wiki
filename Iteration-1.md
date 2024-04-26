@@ -123,14 +123,37 @@ most of the issues had to do with nesting principles. for example, you can not n
 
 I did the following to test the performance of the site
 
-* **First lighthouse test**
+<br>
+
+* **First lighthouse test performace**
+
+when doing a desktop performance test most of the pages of the site scored 92.
+
+It scored low for the total block time, and I tried to mitigate this by removing clutter JS code 
 
 ![Screenshot 2024-04-18 234740](https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/8c42ad29-a0d8-47d5-bfba-5953f35fba4e)
+
+when doing a mobile performance test most of the pages of the site scored 99.
+
+It scored low for the total block time, and I tried to mitigate this by removing clutter JS code 
+
+<img width="800" alt="performace 2" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/8d5e4188-b923-4c69-863a-471441ea1748">
+
+<br>
+<br>
+
+* **First lighthouse test accessibility**
+
+when doing a desktop accessibility test most of the pages of the site scored 81.
+
+<img width="800" alt="accessibility" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/3d176718-2c0b-4e20-809d-2f692994bef0">
+
+
+
 
 > AND MORE...
 
 > * Multiple device test
-> * accesibility
 > * User test with classmate issues
 
 

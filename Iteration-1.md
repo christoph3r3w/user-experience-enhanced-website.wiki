@@ -74,6 +74,10 @@ to prevent this we give the asset a defined width and height.
 To ensure responsive images on your site, you should provide multiple formats and file sizes for your `<img>` or/and `<picture>` tags.
 I have done this like this: 
 
+### loading optimization 
+
+> need to be documented 
+
 <br>
 
 ## CSS

@@ -1,17 +1,34 @@
-# Design & bui;d
+# Design & build
 <br>
 
-In this iteration, I focused on the principle and convention that could be applied. and the addition of some overall features and design elements.
+In this iteration, I focused on the principle and convention that could be applied. and the overall addition of features and design elements.
 <br>
-
-<h1 >yooo</h1>
 
 ## Principles and conventions
 
-### loader 
+### perceived perspective 
+
+it takes about <*this amount of ms*> for a like or share to register so I decided to add a loader 
+
+ <img width="600" alt="loader" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/8badcd8d-fe6e-4d18-bf85-076a219d6a02">
+
+```Javascript
+
+        // add loader
+	this.classList.add('loader');
+
+	// loading state done
+	this.classList.remove('loader');
+
+```
 
 
-### CLS
+
+
+> [loader commit](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/f16b5dac44469513529ddc88c763a224fa28c145)
+
+### responsive images 
+
 
 ### PE
 

@@ -1,26 +1,22 @@
-# Design
-
-During this sprint, I focused on the design for the UI states and some general design aspects
-
+# Design & bui;d
 <br>
 
-## wireflow
-
-## 
-
-
-<br>
-<br>
+In this iteration, I focused on the principle and convention that could be applied. and the addition of some overall features and design elements.
 <br>
 
+<h1 >yooo</h1>
 
-# Build
-I started by refactoring my code 
-this entailed reducing redundant node code, streamlining my HTML by adding components with partials, adding width and height to my `<Img>` elements to reduce layout-shifting, and removing clutter CSS code.
+## Principles and conventions
 
-<br>
+### loader 
 
-## Node & Express 
+
+### CLS
+
+### PE
+
+### Core web vitals
+
 
 
 > server-side :  [general server side changes](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/b6b2e67b4a4b6d203246a2aebcb66b1ff0606891)
@@ -60,13 +56,6 @@ I have done this like this:
 <br>
 <br>
 
-## Principles and conventions
-
-### CLS
-
-### PE
-
-### Core web vitals
 
 <br>
 <br>

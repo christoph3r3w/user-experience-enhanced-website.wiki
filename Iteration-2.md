@@ -29,6 +29,7 @@ it takes about <*this amount of ms*> for a like or share to register so I decide
 
 ### responsive images 
 
+adding responsive images was not possible, there were no alternative formats of the images in the database. its possible to add a plugin to do the converrtion but that has not come to fruition since we do not have control of the api  
 
 ### PE
 

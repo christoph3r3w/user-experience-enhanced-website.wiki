@@ -33,6 +33,20 @@ adding responsive images was not possible, there were no alternative formats of 
 
 ### PE
 
+we had to test if our website for sprint 10 was progressively enhanced
+
+Due to us being taught that we need to start with the contents of the website `HTML` and then work on the styling, it was relatively easy to show how progressively enhanced the website was.
+
+
+> CSS and javascript disabled 
+
+![Untitled video](https://github.com/christoph3r3w/progressive-enhancement/assets/144007933/2f0f0f83-4fb8-4811-9069-9124af8a2599)
+
+
+> CSS and javascript enabled 
+
+![redpers css](https://github.com/christoph3r3w/progressive-enhancement/assets/144007933/25cd582a-72bf-4c32-aee8-d63e999e74c8)
+
 ### Core web vitals
 
 
@@ -46,9 +60,11 @@ adding responsive images was not possible, there were no alternative formats of 
 ## HTML
 
 ### like and share
-> I made my like and share buttons into partials, allowing them to work as components that can be rendered/updated on the client side.
+ I made my like and share buttons into partials, allowing them to work as components that can be rendered/updated on the client side.
 
 > [like/share commit](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/bf8feefac6e35df5815d1f2e8e916d0dd17a8cee)
+
+
 
 
 ### responsive image
@@ -74,7 +90,33 @@ I have done this like this:
 <br>
 <br>
 
+## Client-side JS
 
+### view transition
+I applied view transition 
+
+<img width="400" alt="" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/0ca70177-c301-4f2a-9c3c-503605b9f403">
+<img width="400" alt="" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/e8966e7a-9880-4f71-898c-cc6c7edf487c">
+
+
+[view Transition commit](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/ecc62409d53939052cd522fc70dd62882df9ca8d)
+
+```JS
+// view transition for form
+			if(!document.startViewTransition){
+				//remove loader
+				form.classList.remove('loader');
+			}else{
+				document.startViewTransition(() => {
+				form.classList.remove('loader');
+
+				})
+			}
+
+					form.innerHTML = text;
+
+
+```
 <br>
 <br>
 <br>

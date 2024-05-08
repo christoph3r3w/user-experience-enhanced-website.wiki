@@ -8,8 +8,12 @@ In this iteration, I focused on the principle and convention that could be appli
 
 ### perceived perspective 
 
-it takes about 245 ms for a like or share to register so I decided to add a loader 
-
+it takes between 245 and 748 ms for a like or share to register so I decided to add a loader 
+<br>
+<img width="400" alt="loader" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/e08c45ff-b4d3-4df1-b3ab-548842cfe384">
+<br>
+<img width="400" alt="loader" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/0c3a4809-eeb6-41c0-b3ab-b97c8eb2b7a4">
+<br>
  <img width="600" alt="loader" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/8badcd8d-fe6e-4d18-bf85-076a219d6a02">
 
 ```Javascript

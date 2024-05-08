@@ -8,7 +8,7 @@ In this iteration, I focused on the principle and convention that could be appli
 
 ### perceived perspective 
 
-it takes about <*this amount of ms*> for a like or share to register so I decided to add a loader 
+it takes about 245 ms for a like or share to register so I decided to add a loader 
 
  <img width="600" alt="loader" src="https://github.com/christoph3r3w/user-experience-enhanced-website/assets/144007933/8badcd8d-fe6e-4d18-bf85-076a219d6a02">
 

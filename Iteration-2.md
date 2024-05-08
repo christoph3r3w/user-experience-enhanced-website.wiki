@@ -31,9 +31,7 @@ it takes between 245 and 748 ms for a like or share to register so I decided to 
 
 > [loader commit](https://github.com/christoph3r3w/user-experience-enhanced-website/commit/f16b5dac44469513529ddc88c763a224fa28c145)
 
-### responsive images 
 
-adding responsive images was not possible, there were no alternative formats of the images in the database. its possible to add a plugin to do the converrtion but that has not come to fruition since we do not have control of the api  
 
 ### PE
 
@@ -71,7 +69,11 @@ Due to us being taught that we need to start with the contents of the website `H
 
 
 
-### responsive image
+
+### responsive images 
+
+adding responsive images was not possible, there were no alternative formats of the images in the database. it's possible to add a plugin to do the conversion but that has not come to fruition since we do not have control of the API  
+
 To ensure responsive images on your site, you should provide multiple formats and file sizes for your `<img>` or/and `<picture>` tags.
 I have done this like this: 
 

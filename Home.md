@@ -21,7 +21,7 @@ after the midterm I learned and applied multiple ways to show evidence-of-work, 
 I aim to demonstrate visible improvements in the upcoming sprints.
 
 
-### feedback Midterm
+## feedback Midterm
 
 I received minimal feedback for my midterm due to the lack of evidence. I received the following feedback 
 
@@ -29,7 +29,7 @@ I received minimal feedback for my midterm due to the lack of evidence. I receiv
 
  and acknowledge the setbacks mentioned. I'm already addressing them by prioritizing the maintenance of Portflow checkpoint tasks and improving documentation. Additionally, I understand the importance of structured work in HTML and will focus on enhancing this aspect. 
 
-### feedback client
+## feedback client
 The client was pleased with the product but was expecting more of a redesign for the site. they reiterated that they would like to see us work more on redesigning a component or landmark of the site, and later we can combine all of our unique creations. 
 
 so the goal now is to focus on the performance of the site, the states, and the redesigning of a specific piece of the site.
